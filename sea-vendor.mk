@@ -266,7 +266,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sea/proprietary/vendor/etc/gralloc/gpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/gpu.xml \
     vendor/xiaomi/sea/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/xiaomi/sea/proprietary/vendor/etc/init.insmod.mt6781.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/init.insmod.mt6781.cfg \
-    vendor/xiaomi/sea/proprietary/vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-aidl.mediatek.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/android.hardware.cas@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.cas@1.2-service.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.beanpod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.beanpod.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/android.hardware.gnss-service.mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gnss-service.mediatek.rc \
@@ -316,6 +315,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/mtkpower_applist-mtk-default.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkpower_applist-mtk-default.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/mtkrild.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mtkrild.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/nvram_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/nvram_daemon.rc \
+    vendor/xiaomi/sea/proprietary/vendor/etc/init/thermal-mediatek.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal-mediatek.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/vendor.mediatek.hardware.mmagent-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mmagent-service.rc \
     vendor/xiaomi/sea/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms-service.rc \
@@ -507,7 +507,6 @@ PRODUCT_PACKAGES += \
     AVCSecureVdecCA \
     HEVCSecureVdecCA \
     VP9SecureVdecCA \
-    android.hardware.audio.core-impl-mediatek \
     android.hardware.bluetooth.audio-impl-mediatek \
     arm.graphics-V5-ndk \
     arm.mali.platform-V2-ndk \
@@ -521,7 +520,6 @@ PRODUCT_PACKAGES += \
     gc02m1_macro_aac_mipi_raw_tuning \
     gc02m1_macro_ofilm_mipi_raw_IdxMgr \
     gc02m1_macro_ofilm_mipi_raw_tuning \
-    android.hardware.audio.effect.aidl-impl-mediatek \
     android.hardware.bluetooth.audio@2.0-impl \
     android.hardware.bluetooth.audio@2.1-impl \
     android.hardware.graphics.allocator-V2-mediatek \
@@ -1162,7 +1160,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libflatmode \
-    libformatter-v33 \
+    libformatter_vendor \
     libfsmsmartpaparse \
     libgamehdr \
     libged \
@@ -1261,7 +1259,7 @@ PRODUCT_PACKAGES += \
     libpq_cust_base \
     libpqframework \
     libpqhdrmetaparser \
-    libpqsharememory \
+    libpqsharememory_mtk \
     libpqtuning \
     libpqxmlparser \
     librgbwlightsensor \
@@ -1510,7 +1508,6 @@ PRODUCT_PACKAGES += \
     libmibokeh_mt6873 \
     libmipc \
     libmiriskmanager_isee \
-    libmnl-v33 \
     libmpbase \
     libmsnr \
     libmtk-fusion-ril-prop-vsim \
@@ -1663,13 +1660,11 @@ PRODUCT_PACKAGES += \
     com.android.hardware.cas \
     com.google.android.widevine.nonupdatable \
     com.fingerprints.extension \
-    android.hardware.audio.effect.service-aidl.xml \
-    android.hardware.audio.service-aidl.mediatek.xml \
     android.hardware.cas@1.2-service.xml \
     android.hardware.gatekeeper-service.beanpod.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.tetheroffload-V1-service.xml \
-    bluetooth_audio_hidl.xml \
+    bluetooth_audio.xml \
     gnss-aosp.xml \
     gnss-mtk.xml \
     manifest_allocator.xml \
@@ -1681,7 +1676,7 @@ PRODUCT_PACKAGES += \
     mtk_lbs_service.xml \
     mtkpower_applist-mtk-default.xml \
     power-mediatek.xml \
-    vendor.xiaomi.hardware.displayfeature@1.0-service.xml \
+    thermal-mediatek.xml \
     vendor.xiaomi.hardware.micharge.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
     batterysecret \
@@ -1694,7 +1689,6 @@ PRODUCT_PACKAGES += \
     fuelgauged_nvram \
     gsm0710muxd \
     hostapd_cli \
-    android.hardware.audio.service-aidl.mediatek \
     android.hardware.cas@1.2-service \
     android.hardware.contexthub-service.tinysys \
     android.hardware.gatekeeper-service.beanpod \
@@ -1710,6 +1704,7 @@ PRODUCT_PACKAGES += \
     android.hardware.memtrack-service.mediatek \
     android.hardware.neuralnetworks-shim-service-mtk-legacy \
     android.hardware.secure_element@1.2-service-mediatek \
+    android.hardware.thermal-service.mediatek \
     camerahalserver \
     mtkfusionrild \
     tetheroffloadservice \

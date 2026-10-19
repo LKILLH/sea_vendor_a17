@@ -24248,7 +24248,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_hidl@1.0",
                 "libcodec2_hidl@1.1",
                 "libcodec2_hidl@1.2",
-                "libformatter-v33",
+                "libformatter_vendor",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -24303,7 +24303,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_hidl@1.0",
                 "libcodec2_hidl@1.1",
                 "libcodec2_hidl@1.2",
-                "libformatter-v33",
+                "libformatter_vendor",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -24371,7 +24371,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_hidl@1.0",
                 "libcodec2_hidl@1.1",
                 "libcodec2_hidl@1.2",
-                "libformatter-v33",
+                "libformatter_vendor",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -24424,7 +24424,7 @@ cc_prebuilt_library_shared {
                 "libcodec2_hidl@1.0",
                 "libcodec2_hidl@1.1",
                 "libcodec2_hidl@1.2",
-                "libformatter-v33",
+                "libformatter_vendor",
                 "libdpframework",
                 "android.hardware.graphics.bufferqueue@2.0",
                 "android.hardware.media.bufferpool2-V2-ndk",
@@ -25672,7 +25672,8 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libformatter-v33",
+    name: "libformatter_vendor",
+    stem: "libformatter",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -25680,7 +25681,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libformatter-v33.so",
+                "proprietary/vendor/lib/libformatter.so",
             ],
             shared_libs: [
                 "libion_mtk",
@@ -25699,7 +25700,7 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libformatter-v33.so",
+                "proprietary/vendor/lib64/libformatter.so",
             ],
             shared_libs: [
                 "libion_mtk",
@@ -30344,7 +30345,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libpqsharememory",
+    name: "libpqsharememory_mtk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -30352,7 +30353,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libpqsharememory.so",
+                "proprietary/vendor/lib/libpqsharememory_mtk.so",
             ],
             shared_libs: [
                 "libutils",
@@ -30370,7 +30371,7 @@ cc_prebuilt_library_shared {
         },
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libpqsharememory.so",
+                "proprietary/vendor/lib64/libpqsharememory_mtk.so",
             ],
             shared_libs: [
                 "libutils",
@@ -30406,7 +30407,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libutils",
                 "liblog",
-                "libpqsharememory",
+                "libpqsharememory_mtk",
                 "libc++",
                 "libc",
                 "libm",
@@ -30420,7 +30421,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libutils",
                 "liblog",
-                "libpqsharememory",
+                "libpqsharememory_mtk",
                 "libc++",
                 "libc",
                 "libm",
@@ -32461,7 +32462,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/mt6781/libdpframework.so",
             ],
             shared_libs: [
-                "libpqsharememory",
+                "libpqsharememory_mtk",
                 "libpqtuning",
                 "libhidlbase",
                 "libhidlmemory",
@@ -32490,7 +32491,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/mt6781/libdpframework.so",
             ],
             shared_libs: [
-                "libpqsharememory",
+                "libpqsharememory_mtk",
                 "libpqtuning",
                 "libhidlbase",
                 "libhidlmemory",
@@ -40595,7 +40596,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libmnl-v33",
+    name: "libmnl_mtk",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -40603,7 +40604,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libmnl-v33.so",
+                "proprietary/vendor/lib64/libmnl_mtk.so",
             ],
             shared_libs: [
                 "libc++",
@@ -45612,9 +45613,9 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "bluetooth_audio_hidl.xml",
+    name: "bluetooth_audio.xml",
     owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/bluetooth_audio_hidl.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/bluetooth_audio.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -45720,9 +45721,9 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.xiaomi.hardware.displayfeature@1.0-service.xml",
+    name: "thermal-mediatek.xml",
     owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature@1.0-service.xml",
+    src: "proprietary/vendor/etc/vintf/manifest/thermal-mediatek.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
@@ -46112,7 +46113,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "android.frameworks.stats-V2-ndk",
-                "android.hardware.contexthub-V4-ndk",
+                "android.hardware.contexthub-V5-ndk",
                 "android.hardware.soundtrigger3-V1-ndk",
                 "android.media.soundtrigger.types-V1-ndk",
                 "chre_atoms_log",
@@ -46639,6 +46640,37 @@ cc_prebuilt_binary {
                 "vendor.mediatek.hardware.mtkradioex.se-V1-ndk",
                 "libc++",
                 "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.thermal-service.mediatek",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.thermal-service.mediatek",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc",
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libhardware",
+                "libbase",
+                "libc++",
                 "libm",
                 "libdl",
             ],
@@ -47271,7 +47303,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/mnld",
             ],
             shared_libs: [
-                "libmnl-v33",
+                "libmnl_mtk",
                 "libcurl",
                 "libcutils",
                 "libnvram",
