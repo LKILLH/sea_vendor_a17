@@ -1067,6 +1067,7 @@ PRODUCT_PACKAGES += \
     libTEECommon \
     lib_bsscore \
     lib_iir \
+    lib_power_applist \
     libaal_cust \
     libaal_key \
     libaal_sec \
@@ -1256,7 +1257,9 @@ PRODUCT_PACKAGES += \
     libpcdmr \
     libperfctl_vendor \
     libpixelflinger \
+    libpkm \
     libpower_timer \
+    libpowerhal \
     libpowerhalwrap_vendor \
     libpq_cust_base \
     libpqframework \
@@ -1352,6 +1355,9 @@ PRODUCT_PACKAGES += \
     vendor.mediatek.hardware.mmagent-V1-ndk \
     vendor.mediatek.hardware.mms-V1-ndk \
     vendor.mediatek.hardware.mtkpower-V2-ndk \
+    vendor.mediatek.hardware.mtkpower@1.0 \
+    vendor.mediatek.hardware.mtkpower@1.1 \
+    vendor.mediatek.hardware.mtkpower@1.2 \
     vendor.mediatek.hardware.mtkpower_applist-V2-ndk \
     vendor.mediatek.hardware.netdagent-V1-ndk \
     vendor.mediatek.hardware.netdagent@1.0 \
@@ -1389,7 +1395,7 @@ PRODUCT_PACKAGES += \
     android.hardware.sensors@2.X-subhal-mediatek \
     fingerprint.fpc.default \
     fingerprint.goodix.default \
-    hwcomposer.mtk_common \
+    hwcomposer.mt6781 \
     sensors.elliptic@2.0 \
     sensors.mt6781 \
     vendor.mediatek.hardware.camera.atms_aidl@1.0-impl \
