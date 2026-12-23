@@ -1669,7 +1669,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service.beanpod.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.tetheroffload-V1-service.xml \
-    bluetooth_audio.xml \
+    bluetooth_audio_hidl.xml \
     gnss-aosp.xml \
     gnss-mtk.xml \
     manifest_allocator.xml \
