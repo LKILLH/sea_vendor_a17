@@ -1384,6 +1384,8 @@ PRODUCT_PACKAGES += \
     APUWareUtilsAidlServer \
     android.hardware.memtrack-V1-ndk_prebuilt \
     android.hardware.power-service-mediatek \
+    chre_atoms_log \
+    chremetrics-cpp \
     android.hardware.camera.provider@2.6-impl-mediatek \
     android.hardware.gnss-impl-mediatek \
     android.hardware.sensors@2.X-subhal-mediatek \
@@ -1694,6 +1696,7 @@ PRODUCT_PACKAGES += \
     hostapd_cli \
     android.hardware.audio.service-aidl.mediatek \
     android.hardware.cas@1.2-service \
+    android.hardware.contexthub-service.tinysys \
     android.hardware.gatekeeper-service.beanpod \
     android.hardware.gnss-service.mediatek \
     android.hardware.graphics.allocator-V2-service-mediatek \
