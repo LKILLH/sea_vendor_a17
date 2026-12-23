@@ -1160,7 +1160,7 @@ PRODUCT_PACKAGES += \
     libfgauge_gm30 \
     libfile_op \
     libflatmode \
-    libformatter \
+    libformatter_mtk \
     libfsmsmartpaparse \
     libgamehdr \
     libged \
@@ -1259,7 +1259,7 @@ PRODUCT_PACKAGES += \
     libpq_cust_base \
     libpqframework \
     libpqhdrmetaparser \
-    libpqsharememory \
+    libpqsharememory_mtk \
     libpqtuning \
     libpqxmlparser \
     librgbwlightsensor \
@@ -1665,7 +1665,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service.beanpod.xml \
     android.hardware.neuralnetworks-shim-service-mtk.xml \
     android.hardware.tetheroffload-V1-service.xml \
-    bluetooth_audio.xml \
     gnss-aosp.xml \
     gnss-mtk.xml \
     manifest_allocator.xml \
@@ -1678,8 +1677,6 @@ PRODUCT_PACKAGES += \
     mtkpower_applist-mtk-default.xml \
     power-mediatek.xml \
     thermal-mediatek.xml \
-    bluetooth_audio_hidl.xml \
-    vendor.xiaomi.hardware.displayfeature@1.0-service.xml \
     vendor.xiaomi.hardware.micharge.xml \
     vendor.xiaomi.hw.touchfeature-service.xml \
     batterysecret \
