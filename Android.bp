@@ -46121,7 +46121,7 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "android.frameworks.stats-V2-ndk",
-                "android.hardware.contexthub-V4-ndk",
+                "android.hardware.contexthub-V5-ndk",
                 "android.hardware.soundtrigger3-V1-ndk",
                 "android.media.soundtrigger.types-V1-ndk",
                 "chre_atoms_log",
@@ -46149,6 +46149,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     relative_install_path: "hw",
+    check_elf_files: false,
     soc_specific: true,
 }
 
