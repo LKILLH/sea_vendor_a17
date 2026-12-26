@@ -1132,6 +1132,8 @@ PRODUCT_PACKAGES += \
     charon \
     epdg_wod \
     netdagent \
+    starter \
+    stroke \
     libchromanr \
     libcmdl \
     libcmdl_ndk.mtk.vndk \

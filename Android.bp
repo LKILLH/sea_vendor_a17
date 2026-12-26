@@ -48105,3 +48105,24 @@ cc_prebuilt_binary {
     soc_specific: true,
     init_rc: ["proprietary/vendor/etc/init/netdagent.rc"],
 }
+
+cc_prebuilt_binary {
+    name: "starter",
+    owner: "xiaomi",
+    target: { android_arm64: { srcs: ["proprietary/vendor/bin/starter"], shared_libs: ["libstrongswan", "libhydra", "libcharon-ss", "libc", "libm", "libdl"] } },
+    compile_multilib: "64",
+    strip: { none: true },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "stroke",
+    owner: "xiaomi",
+    target: { android_arm64: { srcs: ["proprietary/vendor/bin/stroke"], shared_libs: ["libstrongswan", "libhydra", "libcharon-ss", "libc", "libm", "libdl"] } },
+    compile_multilib: "64",
+    strip: { none: true },
+    prefer: true,
+    soc_specific: true,
+    init_rc: ["proprietary/vendor/etc/init/init.wod.rc"],
+}
