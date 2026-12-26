@@ -1129,6 +1129,8 @@ PRODUCT_PACKAGES += \
     libcarrierconfig \
     libccci_util \
     libcharon-ss \
+    charon \
+    epdg_wod \
     libchromanr \
     libcmdl \
     libcmdl_ndk.mtk.vndk \

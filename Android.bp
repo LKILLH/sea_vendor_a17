@@ -48059,3 +48059,33 @@ install_symlink {
     installed_location: "lib64/libscltm.so",
     symlink_target: "/vendor/lib64/mt6781/libscltm.so",
 }
+
+cc_prebuilt_binary {
+    name: "charon",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/bin/charon"],
+            shared_libs: ["libstrongswan", "libhydra", "libcharon-ss", "libc", "libm", "libdl"],
+        },
+    },
+    compile_multilib: "64",
+    strip: { none: true },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "epdg_wod",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/bin/epdg_wod"],
+            shared_libs: ["libcutils", "libwo", "libc", "libdl", "libm"],
+        },
+    },
+    compile_multilib: "64",
+    strip: { none: true },
+    prefer: true,
+    soc_specific: true,
+}
