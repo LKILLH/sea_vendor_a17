@@ -48089,3 +48089,19 @@ cc_prebuilt_binary {
     prefer: true,
     soc_specific: true,
 }
+
+cc_prebuilt_binary {
+    name: "netdagent",
+    owner: "xiaomi",
+    target: {
+        android_arm64: {
+            srcs: ["proprietary/vendor/bin/netdagent"],
+            shared_libs: ["libcutils", "liblog", "libforkexecwrap", "libutils", "libhidlbase", "libifcutils_mtk", "vendor.mediatek.hardware.netdagent@1.0", "libc++", "libc", "libm", "libdl"],
+        },
+    },
+    compile_multilib: "64",
+    strip: { none: true },
+    prefer: true,
+    soc_specific: true,
+    init_rc: ["proprietary/vendor/etc/init/netdagent.rc"],
+}

@@ -1131,6 +1131,7 @@ PRODUCT_PACKAGES += \
     libcharon-ss \
     charon \
     epdg_wod \
+    netdagent \
     libchromanr \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
